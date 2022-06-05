@@ -26,7 +26,7 @@ Here is a list of the data types that have Abstract Classes:
 
 Here is a list of the data types that have Wrapper Classes:
 
-| Data Type       | Wrapper Classes                                     |
+| Data Type       | Wrapper Class                                       |
 |-----------------|-----------------------------------------------------|
 | Settings API    | RayTech\WPAbstractClasses\Administration\Setting    |
 | Options API     | RayTech\WPAbstractClasses\Administration\Option     |
