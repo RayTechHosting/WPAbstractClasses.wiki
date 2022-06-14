@@ -1,4 +1,4 @@
-# RayTech Hosting WordPress Abstract Classes
+
 
 This package provides the OOP abstract wrapper PHP classes for using in wordpress to help speed development.
 
