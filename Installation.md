@@ -2,6 +2,6 @@
 
 This package can be installed by composer (recommended)
 
-```php
+```bash
   composer require raytechhosting/wpabstractclasses
 ```
