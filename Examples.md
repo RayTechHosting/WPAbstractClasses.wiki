@@ -1,6 +1,4 @@
-# Examples
-
-## Metabox
+# Metabox
 
 This will give you examples of how you can create easily a metabox for a post type of your choosing.
 
@@ -36,7 +34,7 @@ class Meta extends AbstractMetaBox {
 }
 ```
 
-## Permalinks
+# Permalinks
 
 ```php
 use RayTech\WPAbstractClasses\Permalinks\AbstractPermalink;
@@ -52,7 +50,7 @@ class Permalinks extends AbstractPermalink {
 }
 ```
 
-## Post Type
+# Post Type
 
 This examples creates and configure the post type using all the provided methods from the abstract class.  
 Refer to the documentation for a list of all the methods available to you.  
@@ -80,7 +78,7 @@ class PostType extends AbstractPostType {
 }
 ```
 
-## Taxonomy
+# Taxonomy
 
 ```php
 use RayTech\WPAbstractClasses\Taxonomies\AbstractTaxonomy;
